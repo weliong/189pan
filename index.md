@@ -2,12 +2,12 @@
 
 [![签到状态](https://github.com/weliong/189pan/actions/workflows/main.yml/badge.svg)](https://github.com/weliong/189pan/actions/workflows/main.yml) [![项目主页](https://img.shields.io/badge/GitHub-项目主页-blue?logo=github)](https://github.com/weliong/189pan)
 
-**最后更新:** 2026-12-27 15:29:19 CST
+**最后更新:** 2026-12-28 02:31:27 CST
 
 ## 快速导航
 
 - 🔄 [查看Action运行记录](https://github.com/weliong/189pan/actions)
-- 📋 [查看最新运行](https://github.com/weliong/189pan/actions/runs/52075209443)
+- 📋 [查看最新运行](https://github.com/weliong/189pan/actions/runs/52152849110)
 - 🏠 [返回项目主页](https://github.com/weliong/189pan)
 - ⚙️ [手动触发签到](https://github.com/weliong/189pan/actions/workflows/main.yml)
 
@@ -16,18 +16,18 @@
 # 天翼云盘自动签到抽奖程序
 
 ## 执行概览
-- **启动时间**: 2026-12-27 15:29:19
+- **启动时间**: 2026-12-28 02:31:28
 - **账户数量**: 1 个
 
 ## 账户1
-登录过程出错: HTTPSConnectionPool(host='open.e.189.cn', port=443): Max retries exceeded with url: /api/logbox/oauth2/wap/autoLogin.do?appId=cloud&version=v1.1&clientType=20100&format=redirect&paras=5D0FCF226CC41158649AE3234A7E5C0A564001243B1CFA18D43784C15FBCE1A6CFC968E9A8C84090FCAE07608AA6C441660DE8C8E39F01A228C3DA7985BD9DBFE67892D7155D92209A01A272A32EB037BED5D4B8ED8722673DFA70416B4F4CBD17410506D4C069EAF0CCB5542FA70CD860F00995221A9EEC59BD34AF64CA685DBFBA81921254C4C724235358DF66B44E292416627024D133CDA28E8BCBEB112868771A799F48BED7848F247DEE00BA7D0F3E5E05A35F2BCBDEA1399F92FEFD0A4772D9E56534932B999A2AB25B0915368ABF57570859C1584A973367E383CAAAA65A16365C00682A33018910AF5688D6F28B338BBF115CAB32570526A2C99BC7815E564411A4BBEBC0D59163BACBBFA28C2991544A6137F26A9793EC58ADCCDF1C326B7BE02B007E3A83E6EF9ECE95E7150CEAB3F185CE67B0265DD7D2283723BC36F8730B7C8FE91DEE41966599A5A2754CF359B01E660A3D39DDCE4B9FD1239C5B4FCA78E19EA80A7763D1BC5E8CA7B7EFF904840E52D3B7E778BF59498E1A6127DFE89CE238D859060EEA5AB6F5B68476387213A2E25B1C47879557362593C9351C33B763CA95735A775E611EC60E7313CD0EB2A82E85147851852D086389CE424F2C91E20F58B66EEDC328EBB68B70AAF00865DA96B32844A19EA12FAEF5EDB8E4525603BD9FB0FC3A7314E39E9F70CD346E76B17BD8C105CAF50C6C744F5A4A5FF0E5615CDCF1D92F26&sign=0375DD9D6194C0C289527F02A92A1F923C9E0D5A (Caused by NewConnectionError("HTTPSConnection(host='open.e.189.cn', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable"))
+登录过程出错: HTTPSConnectionPool(host='m.cloud.189.cn', port=443): Max retries exceeded with url: /udb/udb_login.jsp?pageId=1&pageKey=default&clientType=wap&redirectURL=https://m.cloud.189.cn/zhuanti/2021/shakeLottery/index.html (Caused by NewConnectionError("HTTPSConnection(host='m.cloud.189.cn', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable"))
 ### 执行结果
 - **登录状态**: 登录失败
 - **签到结果**: 
 
 ---
 ## 执行统计
-- **结束时间**: 2026-12-27 15:33:51
-- **运行时长**: 272.67 秒
+- **结束时间**: 2026-12-28 02:35:58
+- **运行时长**: 270.07 秒
 
 ✅ **所有账户处理完成！**
